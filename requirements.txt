@@ -1,0 +1,6 @@
+pillow
+opencv-python
+pytesseract
+PySide6-Essentials
+openpyxl
+pyinstaller

@@ -1,0 +1,28 @@
+# Local payroll/card data — never commit real or sample workbooks or photos
+*.xlsx
+*.xlsm
+*.xls
+*.zip
+*.jpg
+*.jpeg
+backups/
+demo/
+training_data/
+real_cards/
+trainungData*
+timecard_training_draft*
+
+# Local session data
+*.db
+*.db-wal
+*.db-shm
+
+# Python / build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+*.log
